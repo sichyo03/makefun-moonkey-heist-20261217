@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Moonkey Heist — a tiny stealth game</title>
+<style>
+html,body{margin:0;background:#0b1020;color:#e8ecff;font-family:system-ui,sans-serif}
+#wrap{max-width:1000px;margin:14px auto;padding:0 12px}
+h1{font-size:22px;margin:4px 0} p{margin:4px 0 10px;color:#aeb8dd}
+canvas{display:block;width:100%;background:#141b33;border:2px solid #33406e;border-radius:10px}
+</style></head><body><div id="wrap">
+<h1>🌙 Moonkey Heist</h1>
+<p>Steal the golden Moonkey, then reach the green EXIT unseen. WASD/arrows move · Shift sneak (quiet, slow) · Click throw a pebble to lure guards · R restart</p>
+<canvas id="game" width="960" height="600"></canvas>
+</div>
+<script src="src/levels.js"></script>
+<script src="src/guards.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body></html>
