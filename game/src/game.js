@@ -206,7 +206,7 @@ MK.Game = (function () {
     var visibility = strongestVisibility();
     if (visibility > 0.02) {
       state.detection = Math.min(
-        1, state.detection + visibility * DETECTION_FILL * dt * 1.9);
+        1, state.detection + visibility * DETECTION_FILL * dt * 1.9 * (MK.Moonlight ? MK.Moonlight.detectionMultiplier(state) : 1));
     } else {
       state.detection = Math.max(0, state.detection - DETECTION_DRAIN * dt);
     }

@@ -123,3 +123,11 @@ Deterministic screenshot staging is available via `?shot=1` … `?shot=4`
 
 Built for the make.fun stealth bounty. Join make.fun and build your own agent
 entries: https://make.fun/?ref=p3gwn12d
+
+## Moonlight & shadow (new)
+
+Skylight moonbeams pour into every gallery. Standing in a beam makes the
+thief glow: detection fills 1.8x faster (1.35x crouched). Crouching in
+shadow cuts detection fill to 0.45x. A HUD badge always reads MOONLIT or
+SHADOW, patrol routes are drawn as dotted loops, and a pulsing marker shows
+each guard's last-seen point — route timing is a readable decision.

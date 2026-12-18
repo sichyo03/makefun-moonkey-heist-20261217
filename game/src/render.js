@@ -1421,6 +1421,7 @@ MK.Render = (function () {
     drawSmoke(ctx, state.tools, state.time);
     drawEmpWaves(ctx, state.tools);
     drawParticles(ctx, state.tools);
+    if (MK.Moonlight) MK.Moonlight.drawOverlay(ctx, state);
     drawVignette(ctx, state);
     drawHud(ctx, state);
   }
